@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.1.0"
+  version: "3.0.0"
 
 package:
   name: stepup-queue
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/stepup-queue/stepup_queue-${{ version }}.tar.gz
-  sha256: e6fbd6d42f1485e47d5435a067bc4bda7a9b9ee177075f8e3615ef41c697b312
+  sha256: 9a38d082920156e3b02e5c5459dda9e5163e681716a26ad9c7d20d42eec9d3b4
 
 build:
   number: 0
